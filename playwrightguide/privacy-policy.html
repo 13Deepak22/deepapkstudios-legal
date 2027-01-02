@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playwright Guide: Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --ink: #0f192e; --mute: #55617a; --paper: #f4f7fc; --card: #ffffff; --line: #dfe5f0; --main: #135deb; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eaf0fb; --mute: #a3afc7; --paper: #0d1526; --card: #16213a; --line: #27344f; --main: #8ab0ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 36px 20px 72px; }
+  header { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; }
+  header svg { width: 64px; height: 64px; flex: none; border-radius: 15px; }
+  h1 { font-size: 28px; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 4px; }
+  h2 { font-size: 20px; line-height: 1.3; letter-spacing: -.01em; margin: 36px 0 8px; }
+  p { margin: 8px 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .mute { color: var(--mute); font-size: 15px; margin: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; }
+  .wide { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.45; margin: 12px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+  a { color: var(--main); text-underline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lfground" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="90" y2="100"><stop offset="0" stop-color="#3A86FF" stop-opacity="1"/><stop offset="0.55" stop-color="#1552DE" stop-opacity="1"/><stop offset="1" stop-color="#0A2374" stop-opacity="1"/></linearGradient><linearGradient id="lfstem" gradientUnits="userSpaceOnUse" x1="28.2" y1="64" x2="28.2" y2="86.4"><stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="0.45" stop-color="#F4F8FF" stop-opacity="1"/><stop offset="1" stop-color="#CBDCFF" stop-opacity="1"/></linearGradient><linearGradient id="lfplay" gradientUnits="userSpaceOnUse" x1="34.2" y1="13.6" x2="74.2" y2="68"><stop offset="0" stop-color="#FFE394" stop-opacity="1"/><stop offset="0.42" stop-color="#FFC83F" stop-opacity="1"/><stop offset="1" stop-color="#F6960A" stop-opacity="1"/></linearGradient><linearGradient id="lflow" gradientUnits="userSpaceOnUse" x1="48.2" y1="13.6" x2="64.2" y2="68"><stop offset="0" stop-color="#B65C00" stop-opacity="0"/><stop offset="0.5" stop-color="#B65C00" stop-opacity="0"/><stop offset="1" stop-color="#B65C00" stop-opacity="0.5"/></linearGradient><linearGradient id="lfhigh" gradientUnits="userSpaceOnUse" x1="28.2" y1="13.6" x2="68.2" y2="68"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.8"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.05"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient><radialGradient id="lfglow" gradientUnits="userSpaceOnUse" cx="28" cy="4" r="84"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><radialGradient id="lfcast" gradientUnits="userSpaceOnUse" cx="38.6" cy="52.411" r="20"><stop offset="0" stop-color="#0A1F55" stop-opacity="0.42"/><stop offset="0.5" stop-color="#0A1F55" stop-opacity="0.42"/><stop offset="0.62" stop-color="#0A1F55" stop-opacity="0.24"/><stop offset="0.78" stop-color="#0A1F55" stop-opacity="0.08"/><stop offset="1" stop-color="#0A1F55" stop-opacity="0"/></radialGradient><filter id="lfsoft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter></defs><rect width="100" height="100" fill="url(#lfground)"/><rect width="100" height="100" fill="url(#lfglow)"/><g filter="url(#lfsoft)" opacity=".38" transform="translate(0 4)"><path d="M28.2,50L37.2,56.5L48,57.6L48,76.5A9.9,9.9 0 0 1 28.2,76.5Z"/><path d="M28.2,29.189A10.4,10.4 0 0 1 42.594,19.586L74.952,33.044A8.4,8.4 0 0 1 74.952,48.556L42.594,62.014A10.4,10.4 0 0 1 28.2,52.411Z"/></g><path d="M28.2,50L37.2,56.5L48,57.6L48,76.5A9.9,9.9 0 0 1 28.2,76.5Z" fill="url(#lfstem)"/><path d="M28.2,50L37.2,56.5L48,57.6L48,76.5A9.9,9.9 0 0 1 28.2,76.5Z" fill="url(#lfcast)"/><path d="M28.2,29.189A10.4,10.4 0 0 1 42.594,19.586L74.952,33.044A8.4,8.4 0 0 1 74.952,48.556L42.594,62.014A10.4,10.4 0 0 1 28.2,52.411Z" fill="url(#lfplay)"/><path d="M28.75,29.189A9.85,9.85 0 0 1 42.383,20.094L74.74,33.552A7.85,7.85 0 0 1 74.74,48.048L42.383,61.506A9.85,9.85 0 0 1 28.75,52.411Z" fill="none" stroke="url(#lflow)" stroke-width="1.1"/><path d="M28.75,29.189A9.85,9.85 0 0 1 42.383,20.094L74.74,33.552A7.85,7.85 0 0 1 74.74,48.048L42.383,61.506A9.85,9.85 0 0 1 28.75,52.411Z" fill="none" stroke="url(#lfhigh)" stroke-width="1.1"/><path d="M38.945,41.981L46.161,49.373L59.361,33.709" fill="none" stroke="#0B1F52" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h1>Privacy policy</h1><p class="mute">Playwright Guide: Learn &amp; Test (com.deepapkstudios.speclab), by DeepAPK Studios. In force since 2 January 2027.</p></div>
+</header>
+<div class="card"><strong>In short:</strong> your progress and your code stay on your phone. There is no account, and DeepAPK Studios has no server for this app. The app shows ads from Google AdMob, and for these ads Google receives some data about the device.</div>
+
+<h2>Who is responsible</h2>
+<p>DeepAPK Studios makes the Android app Playwright Guide. For questions about privacy, write to <a href="mailto:deepapkstudios@gmail.com">deepapkstudios@gmail.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+<li>lessons you finished, answers, solved labs, test results and days of practice</li>
+<li>saved lessons and the code you write in the lab</li>
+<li>settings such as look, text size, code language and the time of your reminder</li>
+</ul>
+<p>The app keeps this in its private storage, which other apps cannot read. It is never sent to us, so we cannot see it, use it or pass it on. If backup is on in your phone's settings, Android may keep a copy in your own Google account.</p>
+
+<h2>The lab</h2>
+<p>The code you write runs inside the app, on a practice shop that is part of the app. It is not sent anywhere.</p>
+
+<h2>Daily reminder</h2>
+<p>The reminder is off until you choose a time. Then the app asks for permission to show notifications. The reminder is made on your phone, and you can turn it off in Settings.</p>
+
+<h2>Sharing</h2>
+<p>When you share a result or a piece of code, your phone asks which app should get it. It goes only to the app you pick.</p>
+
+<h2>Ads from Google AdMob</h2>
+<p>The app shows banner ads on list pages and at the end of lessons and tests. Google's ad software in the app collects this data and shares it with Google and its ad partners. It is used to show and measure ads, for statistics and to prevent fraud:</p>
+<div class="wide"><table>
+<tr><th>Data</th><th>Example</th></tr>
+<tr><td>Device and other IDs</td><td>advertising ID, app set ID</td></tr>
+<tr><td>IP address</td><td>shows roughly where the device is, for example the city</td></tr>
+<tr><td>Use of the app and the ads</td><td>app starts, ads seen, taps on ads</td></tr>
+<tr><td>Crash and performance data</td><td>crash logs, start time, energy use</td></tr>
+</table></div>
+<p>This data is encrypted on its way to Google. Google explains what it does with it and how long it keeps it: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://policies.google.com/privacy">Google privacy policy</a>, <a href="https://policies.google.com/technologies/retention">How Google keeps data</a>.</p>
+<p>We do not add anything to this data. Your answers, your code and your progress are not part of it.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li>In the EEA, the United Kingdom and Switzerland, the app asks you before ads may use your data. You can change your choice later in Settings, Ad privacy choices.</li>
+<li>You can reset or delete the advertising ID in the settings of your phone, under Google or Privacy, then Ads.</li>
+<li>Without internet the app still works, and no ads are loaded.</li>
+</ul>
+
+<h2>How long data is kept, and how to delete it</h2>
+<p>We hold no data about you, so there is nothing to delete on our side. The data on your phone stays until you remove it: “Clear my progress” in Settings deletes your progress, saved lessons and code, and removing the app deletes everything. A copy in your Google account can be deleted in the backup settings of your phone. For data that Google received through ads, use the Google pages linked above.</p>
+
+<h2>Children</h2>
+<p>The app is made for students and working people aged 16 and older. It is not directed to children, and we do not knowingly collect data from them.</p>
+
+<h2>Changes</h2>
+<p>When the app or this policy changes, we update this page and the date at the top.</p>
+
+<p class="mute" style="margin-top:36px"><a href="terms.html">Terms of use</a></p>
+</main>
+</body>
+</html>
